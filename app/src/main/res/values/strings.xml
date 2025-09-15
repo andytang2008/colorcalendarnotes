@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">AndroidCalendar</string>
+
+    <string name="january">January</string>
+    <string name="february">February</string>
+    <string name="march">March</string>
+    <string name="april">April</string>
+    <string name="may">May</string>
+    <string name="june">June</string>
+    <string name="july">July</string>
+    <string name="august">August</string>
+    <string name="september">September</string>
+    <string name="october">October</string>
+    <string name="november">November</string>
+    <string name="december">December</string>
+
+    <string name="sunday">Sunday</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+
+    <string-array name="days_sunday_array">
+        <item>Sun</item>
+        <item>Mon</item>
+        <item>Tue</item>
+        <item>Wed</item>
+        <item>Thu</item>
+        <item>Fri</item>
+        <item>Sat</item>
+    </string-array>
+
+
+    <string name="hint_word">Word...</string>
+    <string name="hint_definition">Definition...</string>
+    <string name="button_save">Save</string>
+    <string name="button_new">New</string>
+    <string name="button_edit">Edit</string>
+    <string name="hint_note_title">Title...</string>
+    <string name="hint_note_content">Content...</string>
+
+    <string name="button_delete">Delete</string>
+    <string name="empty_not_saved">Word not saved because it is empty.</string>
+
+
+    <string name="button_search">Search</string>
+    <string name="search_results">Search results:</string>
+    <string name="menu_search">Search...</string>
+    <string name="empty_word_not_saved">Word not saved because it is empty.</string>
+    <string name="no_result">No result.</string>
+
+    <string name="desc_FloatingActionButton">Add new notes record.</string>
+
+
+    <string name="editWord_menu_item">Delete</string>
+    <string name="hint_note_keyword">Keyword...</string>
+    <string name="hint_note_todoList">To Do List...</string>
+</resources>

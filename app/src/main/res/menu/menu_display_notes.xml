@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".activities.DisplayNotesActivity">
+
+    <group
+        android:id="@+id/group_main"
+        android:checkableBehavior="single">
+        <!-- Add the Search item -->
+        <item
+            android:id="@+id/action_search"
+            android:title="Search"
+            app:showAsAction="always"
+            android:icon="@drawable/ic_search_white2" />
+    </group>
+
+    <item
+        android:id="@+id/overflowMenu"
+        android:title=""
+        app:showAsAction="always"
+        android:icon="@drawable/custom_dots">
+        >
+
+        <menu>
+            <item
+                android:id="@+id/action_search2"
+                android:icon="@drawable/ic_search"
+                android:title="Search" />
+            <item
+                android:id="@+id/action_quit"
+                android:title="Quit"
+                app:showAsAction="always"
+                android:icon="@drawable/ic_quit"
+                />
+        </menu>
+    </item>
+
+    <!-- Add more items as needed -->
+</menu>

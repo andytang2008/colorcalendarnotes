@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group
+        android:id="@+id/group_main"
+        android:checkableBehavior="single">
+        <!-- Add the Search item -->
+        <item
+            android:id="@+id/action_search"
+            android:title="Search"
+            app:showAsAction="always"
+            android:icon="@drawable/ic_search_white2" />
+    </group>
+
+    <item
+        android:id="@+id/overflowMenu"
+        android:title=""
+        app:showAsAction="always"
+        android:icon="@drawable/custom_dots">
+        >
+
+        <menu>
+            <item
+                android:id="@+id/action_search2"
+                android:icon="@drawable/ic_search"
+                android:title="Search"
+                />
+            <item
+                android:id="@+id/all_notes_records"
+                android:icon="@drawable/ic_all_records"
+                android:title="All notes"
+                />
+            <item
+                android:id="@+id/action_privacy_policy"
+                android:title="Privacy Policy"
+                android:icon="@drawable/ic_private_policy"
+                />
+            <item
+                android:id="@+id/action_help"
+                android:title="Help"
+                app:showAsAction="always"
+                android:icon="@drawable/ic_help"
+                />
+
+        </menu>
+    </item>
+
+</menu>
+
+<!--    <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        app:showAsAction="ifRoom"
+        android:icon="@drawable/ic_search" />-->
+
+<!--    <item
+        android:id="@+id/action_settings"
+        android:title="Settings"
+        app:showAsAction="never" />-->

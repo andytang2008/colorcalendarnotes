@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="white">#FFFFFF</color>
+    <color name="grey">#464646</color>
+    <color name="light_yellow">#FFFFED</color>
+    <color name="middle_yellow">#FFE165</color>
+
+    <color name="app_blue">#217398</color>
+    <color name="app_black">#2A2A2A</color>
+    <color name="app_black_click">#3f3f3f</color>
+
+<color name="app_white">#FFFFFF</color>
+    <color name="app_green">#008000</color>
+    <color name="app_red">#FF0000</color>
+    <color name="app_yellow">#FFFF00</color>
+    <color name="app_lightblue">#ADD8E6</color>
+    <color name="app_navy">#000080</color>
+    <color name="colorNavy">#000080</color>
+    <color name="new_color">#FF5722</color>
+    <color name="colorToolbar">#000080</color>
+
+    <color name="colorPrimaryDarkForStatus">#303F9F</color>
+
+    <color name="colorPrimaryDarkBrown">#413729</color>
+    <color name="buttonLabel">#d3d3d3</color>
+    <color name="colorSearchResultBrownBackground">#FFA52A2A</color> <!-- Replace with your desired brown color code -->
+    <color name="colorSearchResultBlueBackground">#FF0000FF</color>
+    <color name="colorSearchResult">#FFF9FBE7</color>
+    <color name="colorSearchResultTitle">#FFC5E1A5</color>
+    <color name="colorSearchResult_backup">#d1c6b7</color>
+
+
+</resources>

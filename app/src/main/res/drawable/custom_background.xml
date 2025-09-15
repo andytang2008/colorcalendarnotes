@@ -1,0 +1,5 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#808080" /> <!-- Background color (in this case, red) red is FF0000-->
+    <corners android:radius="8dp" /> <!-- Rounded corners -->
+</shape>
