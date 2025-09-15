@@ -1,12 +1,10 @@
-# PongGame Android App
-The Game name: Color Calendar Notes
+# Color Calendar Notes Android App
+The APP name: Color Calendar Notes
 
 An Android Pong game developed as a personal project.
 
 ## Features
-- Single-player vs computer
-- Basic scoring system
-- Responsive touch controls
+- Calendar systems
 
 ## How to Run
 1. Open in Android Studio
@@ -40,6 +38,5 @@ E:.
     ├─values-night
     └─xml
 
-
-Game link in Play Store:https://play.google.com/store/apps/details?id=game.offline.ponggame&pli=1
+link in Play Store:https://play.google.com/store/apps/details?id=offline.calendar
 Andy Tang
